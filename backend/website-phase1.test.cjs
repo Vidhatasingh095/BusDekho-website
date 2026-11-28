@@ -10,8 +10,9 @@ test('Website auth flow routes post-login and post-signup users to website.html 
   assert.ok(!cb.includes("'roles.html'"));
 
   const backendSrc = fs.readFileSync('dist/backend.js', 'utf8');
-  assert.ok(backendSrc.includes("location.origin + '/website.html'"));
-  assert.ok(!backendSrc.includes("location.origin + '/roles.html'"));
+  assert.ok(backendSrc.includes("appUrl('website.html')"));
+  assert.ok(backendSrc.includes("appUrl('auth-callback.html')"));
+  assert.ok(!backendSrc.includes("appUrl('roles.html')"));
 
   const liveSrc = fs.readFileSync('dist/live.js', 'utf8');
   assert.ok(liveSrc.includes("sessionStorage.setItem('bd-auth-return', 'website.html')"));

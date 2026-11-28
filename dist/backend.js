@@ -83,6 +83,12 @@ window.BD = (() => {
   const base64url = (bytes) =>
     btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 
+  const appUrl = (file) => {
+    const p = location.pathname || '/';
+    const base = p === '/' ? '' : p.endsWith('/') ? p.slice(0, -1) : /\.html$/i.test(p) ? p.replace(/\/[^/]*$/, '') : p;
+    return location.origin + base + '/' + file;
+  };
+
   async function google() {
     const settings = await request('/auth/v1/settings', 'GET', null, false);
     if (!settings.external?.google) {
@@ -96,7 +102,7 @@ window.BD = (() => {
     const target = new URL(url + '/auth/v1/authorize');
     target.search = new URLSearchParams({
       provider: 'google',
-      redirect_to: location.origin + '/auth-callback.html',
+      redirect_to: appUrl('auth-callback.html'),
       scopes: 'openid email profile',
       code_challenge: challenge,
       code_challenge_method: 's256',
@@ -348,7 +354,7 @@ window.BD = (() => {
     },
     async signup(email, password) {
       const r = await request(
-        '/auth/v1/signup?redirect_to=' + encodeURIComponent(location.origin + '/website.html'),
+        '/auth/v1/signup?redirect_to=' + encodeURIComponent(appUrl('website.html')),
         'POST',
         { email, password },
         false,
