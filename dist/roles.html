@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BusDekho · Live Fleet &amp; Travel Workspace</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="live.css">
+  <link rel="stylesheet" href="web-auth.css">
+</head>
+<body>
+  <header>
+    <a href="website.html"><img src="assets/bus-logo.png" alt="">BusDekho</a>
+    <div class="header-right">
+      <span id="realtime-pill" class="rt-pill" hidden></span>
+      <button id="logout" class="secondary" hidden>Sign out</button>
+    </div>
+  </header>
+  <main id="workspace"></main>
+  <div id="toast" role="status"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="backend.js"></script>
+  <script src="live.js"></script>
+</body>
+</html>

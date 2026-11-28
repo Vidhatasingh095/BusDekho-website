@@ -1,0 +1,23 @@
+{
+  "source_commit": "b48b2918c87c87c5e5513bec0e2f451912d7790e",
+  "files": {
+    "dist/auth-callback.html": "f9d04082e1236e831ea1e8f9590c5f637e3fba6b3c5c9e6261d60a659491ce56",
+    "dist/backend.js": "b7a89b6c6743df87ca42a97606dbbade695ac62a50145b5cdf510f19522705ac",
+    "dist/web-auth.css": "2aae801fd25119ccd2f251b524022f72554fa13ca13b18325e698c76e5acf5b4",
+    "dist/app.js": "ce04176202933be55f5106d4440203d945e8034f513faef258ac797c68e6d9c8",
+    "dist/auth-callback.js": "397d15e7d540286f2d188406f9b27997b990c2047ccd5b399841ddc1f2302c1f",
+    "dist/roles.html": "dfea580511e9beb1565aed3b701c644398a1d41876f232ce0e7079bbf06be653",
+    "dist/website.css": "6e8181ba7e288b4124fc0589237b266741828c994808a63b62bc68226883e5ed",
+    "dist/live.js": "6ab7ca61983c9ff1d677998aa30288216edfc12a0fdd8863595096d771688fc5",
+    "dist/auth-bridge.js": "fc210dece2e3ae3456d93f6c0ec6a511683d33237f4c9de8cf9c8d06efa4ca62",
+    "dist/website.js": "e70fac1e01f774af5fac82bc954de01409e9428f0c8190cfd78ac13d1d621fac",
+    "dist/style.css": "87c0aa0f16581b42e0ad1d7342571d2f0677ac8f3fc71346a6a3b74e7b6fa5e3",
+    "dist/roles.js": "a993dc0136f564a877e67f835acceae7570d5c58511dbfa27c4feef858961529",
+    "dist/live.css": "8b1f1c96264d04a41bd84286a823e9690eca708ba458794b9df35f6bce726821",
+    "dist/roles.css": "11e0bc94682aa900b2e219a55130b834fefc2320e6541b0371732121c2e0d791",
+    "dist/auth-bridge.css": "036621cf63c742a84a275a01be8d72716a85217d0c445bffcf112c97e0177b5a",
+    "dist/website.html": "c1ca74ac8447f294bc1aad95a2c0514cb43185409ced81db284c9c1eafeabb42",
+    "dist/assets/bus-logo.png": "cd26683d0440d0f65d7cde7c5e5627e71b41dcc60a4d3f7072bbb66a0f42f195",
+    "dist/assets/city-bus.jpg": "5052313eba2317b8fc74fda832b46bb8726af8f0ef89e4e320183ff0a8cefdbf"
+  }
+}

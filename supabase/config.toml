@@ -1,0 +1,8 @@
+[project]
+project_id = "mtvxgtxsosjdyojgerfl"
+
+[functions.gps-update]
+verify_jwt = false
+
+[functions.ai-assistant]
+verify_jwt = false

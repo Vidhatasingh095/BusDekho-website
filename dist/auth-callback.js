@@ -1,0 +1,1 @@
+BD.completeOAuth().then(()=>{const target=sessionStorage.getItem('bd-auth-return');sessionStorage.removeItem('bd-auth-return');location.replace(target==='mobile-workspace.html'?target:'website.html');}).catch(error=>{document.getElementById('callback-status').textContent=error.message;document.getElementById('retry').hidden=false;});

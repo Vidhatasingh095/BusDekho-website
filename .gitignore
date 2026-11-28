@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+secrets.h
+**/secrets.h
+hardware/**/secrets.h
+supabase/.temp/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+venv/
+.venv/
+ai-engine/venv/
+ai-engine/.venv/
+ai-engine/models/*.joblib

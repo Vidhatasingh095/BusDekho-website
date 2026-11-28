@@ -1,0 +1,139 @@
+:root{font-family:Inter,system-ui,sans-serif;color:#202333;background:#f5f6fa;font-size:16px}
+*{box-sizing:border-box}
+body{margin:0}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 5%;background:white;border-bottom:1px solid #e7e9ef}
+header a{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none;font-size:23px;font-weight:750}
+header img{width:38px;border-radius:11px}
+.header-right{display:flex;align-items:center;gap:10px}
+main{max-width:1240px;margin:32px auto;padding:0 24px 64px}
+h1{font-size:clamp(28px,4vw,44px);letter-spacing:-1.5px;margin-bottom:12px}
+h2{font-size:22px;margin:10px 0 12px}
+h3{font-size:18px;margin:0 0 8px}
+p{line-height:1.65;color:#606779}
+.eyebrow{color:#c41835;font-size:13px;font-weight:750;letter-spacing:2px}
+.auth{max-width:490px;margin:auto;background:white;padding:30px;border-radius:24px;box-shadow:0 12px 55px #2023330a}
+.auth img{width:64px;border-radius:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:white;border:1px solid #e5e7ee;border-radius:20px;padding:22px;margin:16px 0}
+.card-selected{border-color:#c81936;box-shadow:0 8px 28px #c8193614}
+.card-head-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+button,.button{border:0;border-radius:11px;background:#c81936;color:white;padding:11px 16px;font:600 14px inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+button:disabled{opacity:.5;cursor:wait}
+.secondary{background:#f0f1f6;color:#34384a}
+label{display:block;font-size:14px;font-weight:650;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8dce6;border-radius:10px;background:white;color:#222;font:inherit;min-height:44px}
+form button{margin-top:14px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.roles button.active{background:#c81936;color:white}
+.roles button{background:#f1f2f6;color:#35394b}
+.notice{padding:14px;background:#fff4df;border-radius:10px;font-size:14px;color:#5a4112}
+.status{min-height:28px;color:#a5162d;line-height:1.5;margin:14px 0}
+.tag{background:#eef0f6;padding:5px 10px;border-radius:8px;font-size:12px;font-weight:600;color:#3a4052;text-transform:uppercase}
+.empty{padding:32px;text-align:center;border:1px dashed #cfd4df;border-radius:16px}
+small{font-size:13px;color:#697084}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+a{color:#bc1834}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:12px 20px;background:#232638;color:white;border-radius:12px;max-width:90%;display:none;z-index:2000}
+.auth.inline{box-shadow:none;padding:20px 0;background:transparent}
+.auth.inline h1{font-size:28px}
+[hidden]{display:none!important}
+.google-button{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;background:#fff;color:#202124;border:1px solid #aeb3bf;margin-top:20px;min-height:48px}
+.google-button:hover{background:#f7f9fc}
+.google-help{font-size:14px;line-height:1.5}
+.auth-divider{text-align:center;color:#697084;font-size:14px;margin:18px 0;border-top:1px solid #e0e3ea;padding-top:18px}
+.remember-choice{display:flex;align-items:center;gap:9px;font-size:14px}
+.remember-choice input{width:18px;height:18px;min-height:auto;margin:0;accent-color:#c81936}
+
+/* Live Realtime Map & Telemetry */
+.rt-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;background:#eef0f6;color:#394052;white-space:nowrap}
+.header-right button{white-space:nowrap}
+.rt-pill::before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}
+.rt-connected{background:#e3f5ea;color:#176b3b}
+.rt-reconnecting,.rt-connecting{background:#fff3d6;color:#935c00}
+.rt-error,.rt-disconnected{background:#fde9ec;color:#a5162d}
+
+.live-map-card{background:white;border:1px solid #e5e7ee;border-radius:22px;overflow:hidden;box-shadow:0 12px 34px #2023330a;margin:18px 0 26px}
+.live-map-toolbar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;padding:16px 20px;border-bottom:1px solid #e7e9ef;background:#fafbfd}
+.live-select-group{flex:1;min-width:240px}
+.live-select-group label{margin:0 0 6px}
+.live-map-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.follow-toggle{display:inline-flex;align-items:center;gap:8px;margin:0;font-weight:600;cursor:pointer}
+.follow-toggle input{width:18px;height:18px;min-height:auto;accent-color:#c81936}
+
+.live-map-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);min-height:420px}
+.live-map-canvas{width:100%;min-height:420px;background:#eaecef;z-index:1}
+.live-telemetry-panel{padding:20px;border-left:1px solid #e7e9ef;display:flex;flex-direction:column;gap:14px;background:white}
+.telemetry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.telemetry-head p{margin:4px 0 0}
+.telemetry-badges{display:flex;flex-wrap:wrap;gap:6px}
+.status-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;text-transform:capitalize}
+.hw-online{background:#e3f5ea;color:#176b3b}
+.hw-delayed{background:#fff3d6;color:#935c00}
+.hw-offline,.hw-disabled{background:#fde9ec;color:#a5162d}
+.hw-unassigned{background:#eef0f6;color:#555d72}
+.trip-running{background:#e7efff;color:#1b4f9c}
+.trip-idle{background:#f0f1f6;color:#555d72}
+
+.telemetry-alert{padding:12px 14px;border-radius:12px;font-size:13px;line-height:1.5;font-weight:600}
+.telemetry-alert.is-stale{background:#fde9ec;color:#981429;border:1px solid #f7c3cb}
+.telemetry-alert.is-delayed{background:#fff4d9;color:#825000;border:1px solid #f5dd9d}
+.telemetry-alert.is-waiting{background:#eef4ff;color:#1b4f9c;border:1px solid #c9ddff}
+.telemetry-alert.is-idle{background:#f5f6fa;color:#52596d;border:1px solid #e4e6ef}
+
+.telemetry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.telemetry-stat{background:#f8f9fc;border:1px solid #eaecf2;border-radius:12px;padding:11px 12px}
+.telemetry-stat span{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:#697084;margin-bottom:4px}
+.telemetry-stat strong{font-size:14px;color:#202333;word-break:break-word}
+.telemetry-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+
+.map-fallback{padding:36px 24px;text-align:center;display:grid;place-items:center;gap:10px;height:100%}
+.bd-bus-marker{transition:transform .8s linear}
+.bd-marker-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#202333;color:#fff;font-size:12px;font-weight:700;border:2px solid #fff;box-shadow:0 4px 14px #00000038;white-space:nowrap}
+.bd-bus-marker.is-selected .bd-marker-pill{background:#c81936;transform:scale(1.08)}
+.bd-bus-marker.is-stale .bd-marker-pill{background:#7d6b70}
+.bd-marker-dot{width:8px;height:8px;border-radius:50%;background:#39d98a}
+.bd-bus-marker.is-stale .bd-marker-dot{background:#ff9f43}
+
+.fleet-list-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin:20px 0 6px}
+.search-wrap{min-width:260px;flex:0 1 360px}
+.search-wrap label{margin:0 0 6px}
+.coord-line{font-size:13px;font-weight:600;color:#202333;margin:6px 0}
+.freshness-line{font-size:13px;margin:4px 0}
+.freshness-stale{color:#a5162d;font-weight:650}
+.freshness-delayed{color:#935c00;font-weight:600}
+.freshness-live{color:#176b3b;font-weight:600}
+
+.fleet-form-grid,.device-form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;align-items:end}
+.inline-assign-form{width:100%;border-top:1px solid #eef0f6;padding-top:10px;margin-top:6px}
+.device-list{display:grid;gap:14px}
+.device-row{border:1px solid #e5e7ee;border-radius:16px;padding:16px;background:#fafbfd;display:grid;gap:12px}
+.device-row p{margin:4px 0}
+.device-row-controls .actions{margin-top:6px}
+.device-row-controls select{max-width:320px}
+.token-reveal{background:#fff8eb;border-color:#f4d38c}
+.token-box{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.token-box code{padding:10px 12px;background:#202333;color:#fff;border-radius:10px;font-size:13px;word-break:break-all;flex:1;min-width:220px}
+.toolbar-row{margin-top:14px}
+
+@media(max-width:960px){
+  .live-map-layout{grid-template-columns:1fr}
+  .live-map-canvas{min-height:340px}
+  .live-telemetry-panel{border-left:0;border-top:1px solid #e7e9ef}
+}
+@media(max-width:600px){
+  main{margin:18px auto;padding:0 14px 48px}
+  header{padding:0 14px;gap:8px}
+  header a{font-size:18px}
+  .header-right{gap:6px}
+  .rt-pill{font-size:11px;padding:5px 9px}
+  .header-right button{padding:9px 12px;font-size:13px}
+  .auth{padding:22px}
+  .card{padding:16px}
+  .live-map-toolbar{padding:14px;flex-direction:column;align-items:stretch}
+  .live-select-group{flex:none;width:100%;min-width:0}
+  .live-map-canvas{min-height:300px}
+  .telemetry-grid{grid-template-columns:1fr}
+  .search-wrap{min-width:0;width:100%}
+  .device-row-controls select{max-width:none}
+}

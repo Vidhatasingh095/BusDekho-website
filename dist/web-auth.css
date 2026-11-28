@@ -1,0 +1,65 @@
+.web-login-layout{display:grid;grid-template-columns:1fr 1fr;max-width:1000px;margin:32px auto;background:#fff;border:1px solid #e7e8ef;border-radius:26px;overflow:hidden;box-shadow:0 16px 60px #22283b09}.web-login-brand{padding:60px 45px;background:linear-gradient(150deg,#9f1231,#42122a);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:20px}.web-login-brand img{width:74px;border-radius:20px}.web-login-brand h2{font-size:44px;line-height:1.12;color:#fff;letter-spacing:-1.7px}.web-login-brand p{color:#f4d4df;font-size:18px;line-height:1.7}.web-login-brand .overline{color:#ffd1df}.web-auth{padding:34px;box-shadow:none!important;max-width:500px;margin:auto}.web-auth h1{font-size:32px!important;letter-spacing:-1px}.web-auth label{font-size:14px;display:block;margin:16px 0 7px}.web-auth input,.web-auth select{font:inherit;width:100%;padding:13px;border:1px solid #d5d9e2;border-radius:10px;background:#fff;color:#202333}.web-auth .google-button{width:100%;display:flex;gap:10px;justify-content:center;align-items:center;background:#fff;color:#202124;border:1px solid #b9bec8;padding:13px;border-radius:10px;font-size:16px}.google-g{color:#4285f4;font-weight:800;font-size:22px}.web-auth .auth-divider{text-align:center;border-top:1px solid #e5e7ed;padding-top:14px;font-size:14px;color:#62697a;margin:14px 0}.web-auth .web-password{display:flex;border:1px solid #d5d9e2;border-radius:10px}.web-auth .web-password input{border:0;min-width:0}.web-auth .text-button{background:none;color:#b01734;border:0;padding:10px 4px;font:600 14px system-ui;cursor:pointer}.web-auth .web-password button{padding:10px}.web-auth .remember-choice{display:flex;gap:9px;align-items:center;font-size:14px}.web-auth .remember-choice input{width:17px;height:17px;margin:0}.web-auth .auth-primary{width:100%;padding:14px;background:#bd1735;color:#fff;border:0;border-radius:10px;font:650 16px system-ui;margin-top:8px}.web-auth button:disabled{opacity:.5;cursor:wait}.web-auth .compact{margin:6px 0;min-height:0;color:#a81630;font-size:14px}.web-auth .compact:empty{display:none}.web-auth .auth-switch{text-align:center;font-size:14px}.web-auth .work-login{border-top:1px solid #e5e7ed;padding-top:16px;font-size:14px}.web-auth .work-login summary{cursor:pointer;font-weight:600}.web-auth small{font-size:13px;line-height:1.6;display:block}.web-otp-tools{display:flex;justify-content:space-between}.web-auth #web-otp{font-size:24px;letter-spacing:9px}.web-auth .alternative{display:block;margin:10px auto}@media(max-width:760px){.web-login-layout{display:block;margin:10px auto;border-radius:18px;max-width:500px}.web-login-brand{display:none}.web-auth{padding:25px}.web-auth h1{font-size:28px!important}}@media(prefers-reduced-motion:reduce){.web-auth *{scroll-behavior:auto}}
+
+.website .web-auth-screen{max-width:700px;margin:8px auto 28px}
+.website .web-auth-intro{text-align:center;margin:0 auto 18px;max-width:540px}
+.website .web-auth-intro h2{font-size:28px;line-height:1.2;letter-spacing:-.7px;margin:8px 0}
+.website .web-auth-intro p{font-size:15px;color:var(--secondary);margin:7px 0}
+.website .web-login-layout{display:block;width:100%;max-width:432px;margin:0 auto;padding:18px 24px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 20px #2b1d2408}
+.website .web-auth-card-heading{margin:0 0 16px}
+.website .web-auth-card-heading h2{font-size:27px;line-height:1.2;letter-spacing:-.7px;margin:0 0 5px}
+.website .web-auth-card-heading p{font-size:14px;color:var(--secondary);margin:0}
+.website .web-auth{width:100%;max-width:none;margin:0;padding:0;background:transparent;color:var(--ink)}
+.website .web-auth>.eyebrow,.website .web-auth>h1,.website .web-auth>p:first-of-type{display:none}
+.website .web-auth label{font-size:13px;font-weight:600;color:var(--ink);margin:12px 0 6px}
+.website .web-auth input:not([type=checkbox]),.website .web-auth select{min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:400 16px/1.4 'DM Sans',system-ui,sans-serif}
+.website .web-auth input::placeholder{color:var(--secondary);opacity:.8}
+.website .web-auth .google-button{min-height:48px;padding:9px 12px;border-radius:10px;border-color:var(--line);background:var(--card);color:var(--ink);font-size:15px}
+.website .web-auth .auth-divider{margin:12px 0;padding-top:10px;color:var(--secondary);font-size:13px}
+.website .web-auth .web-password{min-height:48px;align-items:center;border-color:var(--line);border-radius:10px;background:var(--card)}
+.website .web-auth .web-password input{min-height:46px;padding:9px 12px;background:transparent}
+.website .web-auth .text-button{min-height:38px;padding:8px;color:#a52740;font-size:14px}
+.website .web-auth .remember-choice{min-height:30px;gap:9px;margin:10px 0;font-size:13px;font-weight:500}
+.website .web-auth .remember-choice input{flex:0 0 17px;accent-color:#a52740}
+.website .web-auth .auth-primary{min-height:48px;padding:11px 14px;margin-top:4px;border-radius:10px;background:#a52740;font:600 16px/1.4 'DM Sans',system-ui,sans-serif}
+.website .web-auth .compact{font-size:13px;line-height:1.45}
+.website .web-auth .auth-switch{margin:10px 0 4px;color:var(--secondary);font-size:14px}
+.website .web-auth .work-login{padding-top:12px;margin-top:8px;border-color:var(--line);font-size:13px}
+.website .web-auth .work-login summary{min-height:36px;color:var(--ink)}
+.website .web-auth .work-login small{margin-top:5px;color:var(--secondary)}
+.website #live-auth label{margin:9px 0 5px}
+.website #live-auth .google-button{min-height:44px;margin-top:0}
+.website #live-auth .auth-divider{margin:8px 0;padding-top:8px}
+.website .demo-presets{margin-top:12px;padding-top:8px;border-top:1px solid var(--line);font-size:13px}
+.website .demo-presets summary{min-height:38px;display:flex;align-items:center;color:var(--ink);font-weight:600;cursor:pointer}
+.website .demo-presets p{margin:4px 0 10px;color:var(--secondary);font-size:12px;line-height:1.5}
+.website .demo-presets-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.website .demo-presets-grid button{min-height:40px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--soft);color:var(--ink);font-size:13px;font-weight:600}
+.website .demo-presets-grid button:hover{border-color:#a52740;color:#a52740}
+.website .demo-presets-grid button:focus-visible{outline:3px solid #d77891;outline-offset:2px}
+.website .web-auth #web-role{min-height:44px}
+.website .web-auth #web-otp{font-size:20px;letter-spacing:7px}
+.website .web-auth .web-otp-tools{margin-top:4px}
+.website .web-auth button:focus-visible,.website .web-auth input:focus-visible,.website .web-auth select:focus-visible{outline:3px solid #d77891;outline-offset:2px}
+html[data-theme=dark] .website .web-login-layout{box-shadow:0 8px 24px #0003}
+html[data-theme=dark] .website .web-auth input:not([type=checkbox]),html[data-theme=dark] .website .web-auth select,html[data-theme=dark] .website .web-auth .google-button{background:var(--soft);color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] .website .web-auth .web-password{background:var(--soft)}
+html[data-theme=dark] .website .web-auth .web-password input{background:transparent}
+html[data-theme=dark] .website .web-auth .text-button{color:#ff9caf}
+html[data-theme=dark] .website .web-auth .auth-primary{background:#a52740;color:#fff}
+html[data-theme=dark] .website .demo-presets-grid button:hover{color:#ff9caf;border-color:#ff9caf}
+@media(max-width:600px){
+ .website .web-auth-screen{margin:8px auto 20px}
+ .website .web-auth-intro{margin-bottom:14px}
+ .website .web-auth-intro h2{font-size:25px}
+ .website .web-login-layout{padding:20px;border-radius:14px}
+ .website .web-auth-card-heading h2{font-size:25px}
+}
+.website.auth-view main>header{min-height:64px;margin-bottom:16px}
+.website #live-auth:not(.provider-checked) #google-login{display:none}
+.website #live-auth.provider-checked #google-login{display:flex}
+.website #live-auth:not(.google-enabled) .auth-divider{display:none}
+.website #live-auth.google-enabled .auth-divider{display:block}
+.website #live-auth #google-status:empty{display:none}
+.website #live-auth #google-status{display:block}
+.website #live-auth.google-disabled #google-login:disabled{opacity:.82;background:var(--soft);color:var(--secondary);cursor:not-allowed}
+.website #content.auth-page~#web-footer{display:none}

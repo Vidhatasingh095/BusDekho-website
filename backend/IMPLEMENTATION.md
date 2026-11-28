@@ -1,0 +1,11 @@
+# BusDekho scoped update — 26 November 2026
+
+Website frontend uses app.js, style.css, live.js, auth-bridge.js and web-auth.css. Mobile frontend uses separate mobile-* files. Shared backend.js and auth-callback.js handle database/auth sessions only. Mobile authentication markup is preserved. Website sign-in defaults to available email authentication; phone OTP appears when enabled by Supabase.
+
+Mobile travel adds explicit-tap speech recognition, six language selections, deterministic natural-command intent parsing (not an external LLM), device text-to-speech, actual-data announcements, authenticated tracking reads, animated Leaflet bus markers, actual route geometry, stop selection and follow controls. GPS refresh is polled every 15 seconds while visible; location samples older than two minutes are not marked live. ETA is driver-reported and expires; distance is straight-line. Owners can upload validated route geometry and drivers can update trip status.
+
+SOS offers permissioned GPS, nearby OpenStreetMap facility lookup, 112 calling, reviewed device sharing/copying, and authenticated support incident recording. No police/hospital dispatch integration is connected. Device sharing is not recipient delivery verification. Facility listings are unverified and limited to five kilometres. No live emergency call/message was sent during testing.
+
+Limitations: existing mobile platform is a browser application, not a newly built Android/iOS binary. Recognition and regional voices depend on browser/device availability and require physical-device testing. Google and phone providers were disabled in the connected Supabase settings at verification; email is enabled and requires confirmation. No live fleet data was available for end-to-end GPS/ETA testing. Configure authorized communication providers before implementing automatic emergency dispatch.
+
+Validation: ten Node tests cover auth PKCE failure paths, voice intents, stale data, announcements, geometry and frontend isolation. Browser checks verified website sign-in/signup switching and the SOS review/confirmation gate without external sends. Supabase security advisor returned no findings. Mobile auth equivalence is checked against the preceding published commit.

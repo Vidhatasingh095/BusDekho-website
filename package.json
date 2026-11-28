@@ -1,0 +1,13 @@
+{
+  "name": "busdekho-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Export of existing BusDekho Website source",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "test": "node --test backend/auth.test.cjs backend/gps-tracking.test.cjs backend/website-phase1.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
